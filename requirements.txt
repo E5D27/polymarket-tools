@@ -1,0 +1,5 @@
+requests
+pandas
+openpyxl
+eth-account
+py-clob-client
